@@ -1,0 +1,149 @@
+{
+  "SciFi_Geek_1": {
+    "Interstellar": 5.0,
+    "Inception": 5.0,
+    "Avatar": 4.5,
+    "The Matrix": 5.0,
+    "The Dark Knight": 4.0,
+    "The Avengers": 4.0,
+    "Star Wars": 4.5,
+    "Guardians of the Galaxy": 4.0,
+    "Titanic": 1.0,
+    "The Notebook": 1.0
+  },
+  "SciFi_Geek_2": {
+    "Interstellar": 4.5,
+    "Inception": 4.0,
+    "Avatar": 5.0,
+    "The Matrix": 4.5,
+    "The Martian": 5.0,
+    "Spider-Man: Homecoming": 4.0,
+    "Iron Man": 4.5,
+    "Star Wars": 4.0,
+    "Pulp Fiction": 2.0
+  },
+  "Romance_Lover_1": {
+    "Titanic": 5.0,
+    "The Notebook": 5.0,
+    "La La Land": 4.5,
+    "The Great Gatsby": 4.0,
+    "Forrest Gump": 4.5,
+    "Interstellar": 2.0,
+    "The Matrix": 1.0,
+    "The Dark Knight": 1.5,
+    "Avatar": 3.0,
+    "Twilight": 4.0
+  },
+  "Romance_Lover_2": {
+    "Titanic": 4.5,
+    "The Notebook": 4.5,
+    "La La Land": 5.0,
+    "About Time": 5.0,
+    "Pride & Prejudice": 4.5,
+    "The Avengers": 1.0,
+    "Inception": 2.0,
+    "Fight Club": 1.0,
+    "Forrest Gump": 4.0
+  },
+  "Crime_Buff_1": {
+    "Pulp Fiction": 5.0,
+    "The Godfather": 5.0,
+    "Fight Club": 4.5,
+    "The Dark Knight": 5.0,
+    "Goodfellas": 4.5,
+    "Se7en": 5.0,
+    "The Silence of the Lambs": 4.5,
+    "The Notebook": 1.0,
+    "Titanic": 1.5,
+    "Frozen": 1.0
+  },
+  "Crime_Buff_2": {
+    "Pulp Fiction": 4.5,
+    "The Godfather": 4.5,
+    "Fight Club": 5.0,
+    "The Dark Knight": 4.5,
+    "The Shawshank Redemption": 5.0,
+    "The Departed": 4.5,
+    "Se7en": 4.0,
+    "Interstellar": 3.0,
+    "Avatar": 2.0
+  },
+  "Animation_Fan_1": {
+    "Toy Story": 5.0,
+    "Finding Nemo": 5.0,
+    "Up": 4.5,
+    "Frozen": 4.5,
+    "The Lion King": 5.0,
+    "Inside Out": 5.0,
+    "Shrek": 4.0,
+    "Pulp Fiction": 1.0,
+    "Fight Club": 1.5,
+    "The Godfather": 1.0
+  },
+  "Animation_Fan_2": {
+    "Toy Story": 4.5,
+    "Finding Nemo": 4.5,
+    "Monsters, Inc.": 5.0,
+    "Wall-E": 5.0,
+    "Spirited Away": 4.5,
+    "The Lion King": 4.0,
+    "Shrek": 4.5,
+    "The Matrix": 2.0,
+    "The Dark Knight": 3.0
+  },
+  "Action_Junkie_1": {
+    "The Avengers": 5.0,
+    "Iron Man": 4.5,
+    "The Dark Knight": 5.0,
+    "Mad Max: Fury Road": 5.0,
+    "Avatar": 4.0,
+    "Transformers": 4.0,
+    "The Matrix": 4.5,
+    "Gladiator": 4.0,
+    "La La Land": 1.0,
+    "The Notebook": 1.0
+  },
+  "Action_Junkie_2": {
+    "The Avengers": 4.5,
+    "Captain America: Civil War": 4.5,
+    "The Dark Knight": 4.0,
+    "Die Hard": 5.0,
+    "Speed": 4.0,
+    "John Wick": 5.0,
+    "Gladiator": 4.5,
+    "Inception": 4.0,
+    "Titanic": 1.5
+  },
+  "Classic_Critic_1": {
+    "The Godfather": 5.0,
+    "The Shawshank Redemption": 5.0,
+    "Forrest Gump": 4.5,
+    "Pulp Fiction": 4.0,
+    "The Dark Knight": 4.0,
+    "Fight Club": 4.0,
+    "Avatar": 2.0,
+    "Transformers": 1.0,
+    "Twilight": 1.0
+  },
+  "Comedy_Lover_1": {
+    "The Hangover": 5.0,
+    "Superbad": 5.0,
+    "Step Brothers": 4.5,
+    "Shrek": 4.0,
+    "Anchorman": 4.5,
+    "Dumb and Dumber": 4.0,
+    "Toy Story": 4.0,
+    "Interstellar": 1.5,
+    "The Godfather": 1.0
+  },
+  "Comedy_Lover_2": {
+    "The Hangover": 4.0,
+    "Superbad": 4.5,
+    "21 Jump Street": 5.0,
+    "Mean Girls": 4.5,
+    "Liar Liar": 4.0,
+    "Monsters, Inc.": 4.0,
+    "Inception": 2.0,
+    "Se7en": 1.5
+  }
+}

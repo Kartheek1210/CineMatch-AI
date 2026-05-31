@@ -1,0 +1,50 @@
+# ===========================
+# Python / Backend
+# ===========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+venv/
+env/
+.env
+.venv
+ENV/
+
+# ===========================
+# Frontend / Node
+# ===========================
+node_modules/
+frontend/dist/
+frontend/build/
+frontend/.vite/
+
+# ===========================
+# OS & Editor
+# ===========================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+*.code-workspace
+
+# ===========================
+# Secrets / Environment
+# ===========================
+.env
+.env.local
+.env.production
+*.secret
+
+# ===========================
+# Large Data Files (keep CSV tracked)
+# Uncomment if you want to skip them:
+# ===========================
+# backend/data/*.csv
